@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julia Strum | Marketing, Strategy &amp; Analytics</title>
+<meta name="description" content="Julia Strum is a Cornell University senior in Applied Economics and Management concentrating in Marketing and Business Analytics, with experience in paid media, market research, and social content strategy at Morgan Stanley, Suzy, and Clinique.">
+<meta name="author" content="Julia Strum">
+<meta name="theme-color" content="#F8F6F1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julia Strum | Marketing, Strategy &amp; Analytics">
+<meta property="og:description" content="Cornell senior combining data analysis, consumer insight, and creative marketing strategy.">
+<meta property="og:image" content="profile.jpg">
+<style>
+  :root {
+    --ivory: #F8F6F1;
+    --burgundy: #762C43;
+    --burgundy-dark: #5C2134;
+    --charcoal: #262426;
+    --muted: #5A5558;
+    --beige: #E8DDD5;
+    --white: #FFFFFF;
+    --rule: #D9CFC7;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --nav-h: 68px;
+    --max: 1120px;
+    --pad: clamp(20px, 5vw, 48px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--nav-h) + 24px);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--charcoal);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+  }
+
+  a { color: var(--burgundy); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--burgundy-dark); }
+
+  :focus-visible {
+    outline: 2px solid var(--burgundy);
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 16px;
+    top: -60px;
+    z-index: 200;
+    background: var(--burgundy);
+    color: var(--white);
+    padding: 10px 16px;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .skip-link:focus { top: 12px; color: var(--white); }
+
+  .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 var(--pad);
+  }
+
+  /* ---------- Navigation ---------- */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(248, 246, 241, 0.94);
+    -webkit-backdrop-filter: saturate(140%) blur(8px);
+    backdrop-filter: saturate(140%) blur(8px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 200ms ease;
+  }
+  .site-header.scrolled { border-bottom-color: var(--rule); }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--nav-h);
+  }
+
+  .brand {
+    font-family: var(--serif);
+    font-size: 21px;
+    letter-spacing: 0.01em;
+    color: var(--charcoal);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .brand span { color: var(--burgundy); }
+  .brand:hover { color: var(--charcoal); }
+
+  .nav-links {
+    display: flex;
+    gap: clamp(20px, 3vw, 36px);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    text-decoration: none;
+    padding: 6px 0;
+    border-bottom: 1px solid transparent;
+    transition: color 150ms ease, border-color 150ms ease;
+  }
+  .nav-links a:hover,
+  .nav-links a[aria-current="true"] {
+    color: var(--burgundy);
+    border-bottom-color: var(--burgundy);
+  }
+
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid var(--rule);
+    color: var(--charcoal);
+    font: 500 12px/1 var(--sans);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 11px 14px;
+    cursor: pointer;
+    min-height: 40px;
+  }
+  .menu-toggle:hover { border-color: var(--burgundy); color: var(--burgundy); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: clamp(40px, 8vw, 96px) 0 clamp(56px, 9vw, 112px);
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(40px, 7vw, 96px);
+    align-items: center;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    margin: 0 0 22px;
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(46px, 7.4vw, 88px);
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+    margin: 0 0 26px;
+  }
+
+  .headline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: clamp(21px, 2.3vw, 26px);
+    line-height: 1.4;
+    color: var(--burgundy);
+    margin: 0 0 22px;
+    max-width: 30ch;
+  }
+
+  .intro {
+    color: var(--muted);
+    max-width: 50ch;
+    margin: 0 0 36px;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 26px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--burgundy);
+    transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  }
+  .btn-primary { background: var(--burgundy); color: var(--white); }
+  .btn-primary:hover { background: var(--burgundy-dark); border-color: var(--burgundy-dark); color: var(--white); }
+  .btn-secondary { background: transparent; color: var(--burgundy); }
+  .btn-secondary:hover { background: var(--burgundy); color: var(--white); }
+  .btn .arrow { font-family: var(--sans); font-size: 15px; line-height: 1; }
+
+  .portrait {
+    position: relative;
+    margin: 0;
+    justify-self: end;
+    width: 100%;
+    max-width: 420px;
+  }
+  .portrait::before {
+    content: "";
+    position: absolute;
+    inset: 22px -22px -22px 22px;
+    background: var(--beige);
+    z-index: 0;
+  }
+  .portrait img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 22%;
+    background: var(--beige);
+  }
+
+  /* ---------- Sections ---------- */
+  section.block {
+    padding: clamp(64px, 9vw, 112px) 0;
+    border-top: 1px solid var(--rule);
+  }
+  section.block.tint { background: var(--beige); border-top-color: var(--beige); }
+
+  .section-head {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 40px;
+    align-items: baseline;
+    margin-bottom: clamp(36px, 5vw, 56px);
+  }
+  .section-num {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+  }
+  .section-head h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(34px, 4.4vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+
+  .indent { margin-left: calc(220px + 40px); }
+
+  /* About */
+  .about-text {
+    font-family: var(--serif);
+    font-size: clamp(20px, 2.1vw, 24px);
+    line-height: 1.6;
+    max-width: 34em;
+    margin: 0;
+  }
+  .about-text p { margin: 0 0 0.9em; }
+  .about-text p:last-child { margin-bottom: 0; }
+
+  /* Entries (experience, leadership) */
+  .entries { list-style: none; margin: 0; padding: 0; }
+
+  .entry {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 40px;
+    padding: 34px 0;
+    border-top: 1px solid var(--rule);
+  }
+  .entry:last-child { border-bottom: 1px solid var(--rule); }
+  .tint .entry { border-color: #CFC1B6; }
+
+  .entry-meta {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.6;
+    padding-top: 6px;
+  }
+  .entry-meta time { white-space: nowrap; }
+
+  .entry h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(24px, 2.5vw, 29px);
+    line-height: 1.2;
+    margin: 0 0 4px;
+  }
+  .entry .role {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin: 0 0 16px;
+  }
+
+  .bullets {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 62ch;
+  }
+  .bullets li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 10px;
+  }
+  .bullets li:last-child { margin-bottom: 0; }
+  .bullets li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.8em;
+    width: 10px;
+    height: 1px;
+    background: var(--burgundy);
+  }
+
+  /* Education */
+  .edu {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: clamp(32px, 5vw, 64px);
+  }
+  .edu h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+  .edu .school {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin: 0 0 22px;
+  }
+  .facts {
+    margin: 0;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 12px 28px;
+    font-size: 16px;
+  }
+  .facts dt {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 3px;
+  }
+  .facts dd { margin: 0; }
+
+  .coursework {
+    background: var(--white);
+    padding: clamp(24px, 3vw, 34px);
+    border-top: 2px solid var(--burgundy);
+  }
+  .label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    margin: 0 0 16px;
+  }
+  .coursework ul { list-style: none; margin: 0; padding: 0; }
+  .coursework li {
+    font-family: var(--serif);
+    font-size: 18px;
+    padding: 9px 0;
+    border-bottom: 1px solid #EEE7E1;
+  }
+  .coursework li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+  /* Skills */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--rule);
+  }
+  .skill-group {
+    padding: 30px 28px 34px 0;
+  }
+  .skill-group:nth-child(even) {
+    padding-left: 28px;
+    border-left: 1px solid var(--rule);
+  }
+  .skill-group:nth-child(n+3) { border-top: 1px solid var(--rule); }
+  .skill-group h3 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    margin: 0 0 20px;
+  }
+  .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .tags li {
+    font-size: 15px;
+    padding: 9px 15px;
+    background: var(--white);
+    border: 1px solid var(--rule);
+    line-height: 1.3;
+  }
+
+  /* Contact */
+  .contact-lead {
+    font-family: var(--serif);
+    font-size: clamp(22px, 2.6vw, 30px);
+    line-height: 1.4;
+    max-width: 30ch;
+    margin: 0 0 36px;
+  }
+  .contact-list { list-style: none; margin: 0; padding: 0; max-width: 640px; }
+  .contact-list li {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 20px;
+    align-items: baseline;
+    padding: 20px 0;
+    border-top: 1px solid #CFC1B6;
+  }
+  .contact-list li:last-child { border-bottom: 1px solid #CFC1B6; }
+  .contact-list .label { margin: 0; }
+  .contact-list a {
+    font-family: var(--serif);
+    font-size: clamp(19px, 2.2vw, 24px);
+    color: var(--charcoal);
+    text-decoration: none;
+    border-bottom: 1px solid var(--burgundy);
+    overflow-wrap: anywhere;
+  }
+  .contact-list a:hover { color: var(--burgundy); }
+
+  /* Footer */
+  .site-footer {
+    background: var(--charcoal);
+    color: #D8D2CE;
+    padding: 32px 0;
+    font-size: 14px;
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .site-footer .fname { font-family: var(--serif); font-size: 18px; color: var(--white); }
+  .site-footer p { margin: 0; }
+
+  /* ---------- Motion ---------- */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 380ms ease-out, transform 380ms ease-out;
+  }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px) {
+    .section-head, .entry { grid-template-columns: 170px minmax(0, 1fr); gap: 28px; }
+    .indent { margin-left: calc(170px + 28px); }
+  }
+
+  @media (max-width: 820px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .portrait { order: -1; justify-self: start; width: calc(100% - 22px); max-width: 300px; }
+    .section-head { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .indent { margin-left: 0; }
+    .entry { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 28px 0; }
+    .entry-meta { padding-top: 0; }
+    .edu { grid-template-columns: minmax(0, 1fr); }
+    .skills-grid { grid-template-columns: minmax(0, 1fr); }
+    .skill-group, .skill-group:nth-child(even) { padding: 26px 0 28px; border-left: 0; }
+    .skill-group + .skill-group { border-top: 1px solid var(--rule); }
+  }
+
+  @media (max-width: 720px) {
+    :root { --nav-h: 60px; }
+    .menu-toggle { display: inline-flex; align-items: center; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: var(--nav-h);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      gap: 0;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--rule);
+      padding: 6px var(--pad) 14px;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a {
+      display: block;
+      padding: 14px 0;
+      font-size: 14px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .nav-links li:last-child a { border-bottom: 0; }
+    .nav-links a:hover, .nav-links a[aria-current="true"] { border-bottom-color: var(--rule); }
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .portrait { max-width: 250px; }
+    .actions .btn { flex: 1 1 100%; }
+    .facts { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .facts dd { margin-bottom: 12px; }
+    .contact-list li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <nav class="wrap nav" aria-label="Primary">
+    <a class="brand" href="#top">Julia Strum<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow reveal">Marketing &middot; Strategy &middot; Analytics</p>
+        <h1 id="hero-name" class="reveal">Julia Strum</h1>
+        <p class="headline reveal">Turning consumer data into marketing strategy and creative direction.</p>
+        <p class="intro reveal">Cornell senior concentrating in Marketing and Business Analytics, with hands-on experience in paid media, market research, and global social strategy at Morgan Stanley, Suzy, and Clinique.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="#experience">View experience <span class="arrow" aria-hidden="true">&darr;</span></a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/julia-strum/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow" aria-hidden="true">&nearr;</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <figure class="portrait reveal">
+        <img src="profile.jpg" alt="Portrait of Julia Strum smiling, wearing a black blazer over a white top" width="1175" height="1511">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">01 &mdash; About</span>
+        <h2 id="about-title">Analysis in service of the idea.</h2>
+      </div>
+      <div class="about-text indent reveal">
+        <p>I&rsquo;m a senior at Cornell&rsquo;s Dyson School concentrating in Marketing and Business Analytics, and my internships have taken me from paid media analytics at Morgan Stanley to market research at Suzy and global social strategy at Clinique.</p>
+        <p>My approach starts in the numbers&mdash;2,000+ organic posts, 150+ paid assets, 500+ client accounts&mdash;and ends in something a team can act on, whether that&rsquo;s a trend that shapes a creative brief or growth opportunities presented to a CMO.</p>
+        <p>I&rsquo;m building a career in marketing strategy, paid media, consumer insights, and brand management: work where rigorous analysis and an instinct for what makes people pay attention both matter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="block" id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">02 &mdash; Experience</span>
+        <h2 id="experience-title">Professional experience</h2>
+      </div>
+      <ol class="entries" reversed>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2026-06">June 2026</time> &ndash; <time datetime="2026-08">August 2026</time><br>New York, NY
+          </div>
+          <div>
+            <h3>Morgan Stanley</h3>
+            <p class="role">Marketing Analyst, Paid Media</p>
+            <ul class="bullets">
+              <li>Led a paid media competitive analysis that identified seven newsletter growth opportunities, presented to the company&rsquo;s CMO.</li>
+              <li>Analyzed paid performance across 150+ assets and five media channels to inform creative development, and evaluated six new digital media partners and tactics to guide executive-level advertising investment.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2025-06">June 2025</time> &ndash; <time datetime="2025-08">August 2025</time><br>New York, NY
+          </div>
+          <div>
+            <h3>Suzy Market Research</h3>
+            <p class="role">Customer Success Intern</p>
+            <ul class="bullets">
+              <li>Executed two market research studies end to end, from design and fielding through analysis and final client delivery.</li>
+              <li>Forecasted AI adoption across 500+ clients by merging Salesforce, Mixpanel, and Power BI data in a custom GPT.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2024-06">June 2024</time> &ndash; <time datetime="2024-08">August 2024</time><br>New York, NY
+          </div>
+          <div>
+            <h3>The Est&eacute;e Lauder Companies &middot; Clinique</h3>
+            <p class="role">Global Social Media and Content Strategy Intern</p>
+            <ul class="bullets">
+              <li>Produced Clinique&rsquo;s end-of-year social report, analyzing and synthesizing data from 2,000+ brand-owned organic posts.</li>
+              <li>Identified high-performing content trends across paid and organic social to support monthly creative briefs.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="block tint" id="education" aria-labelledby="education-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">03 &mdash; Education</span>
+        <h2 id="education-title">Education</h2>
+      </div>
+      <div class="edu indent">
+        <div class="reveal">
+          <h3>Cornell University</h3>
+          <p class="school">Charles H. Dyson School of Applied Economics and Management, SC Johnson College of Business</p>
+          <dl class="facts">
+            <dt>Degree</dt>
+            <dd>B.S. in Applied Economics and Management</dd>
+            <dt>Concentrations</dt>
+            <dd>Marketing; Business Analytics</dd>
+            <dt>Graduation</dt>
+            <dd>Expected May 2027</dd>
+            <dt>GPA</dt>
+            <dd>3.95</dd>
+          </dl>
+        </div>
+        <div class="coursework reveal">
+          <p class="label">Relevant coursework</p>
+          <ul>
+            <li>Data-Driven Marketing</li>
+            <li>Marketing Research</li>
+            <li>Consumer Behavior</li>
+            <li>Marketing Strategy &amp; Planning</li>
+            <li>Marketing Communications</li>
+            <li>Brand Management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section class="block" id="leadership" aria-labelledby="leadership-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">04 &mdash; Leadership</span>
+        <h2 id="leadership-title">Leadership and teaching</h2>
+      </div>
+      <ul class="entries">
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2024-12">December 2024</time> &ndash; Present<br>Ithaca, NY
+          </div>
+          <div>
+            <h3>Cornell Marketing Agency</h3>
+            <p class="role">President &amp; Consultant</p>
+            <ul class="bullets">
+              <li>Drove a 15% increase in applications by auditing and optimizing the club&rsquo;s outreach strategy and social presence.</li>
+              <li>Lead a marketing education program for 20+ members, teaching branding, integrated media, and market research.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2024-08">August 2024</time> &ndash; <time datetime="2025-12">December 2025</time><br>Ithaca, NY
+          </div>
+          <div>
+            <h3>Cornell SC Johnson College of Business</h3>
+            <p class="role">Teaching Assistant, Hospitality Quantitative Analysis &amp; Microeconomics</p>
+            <ul class="bullets">
+              <li>Supported 100+ students through office hours, answering questions, and coordinating study sessions.</li>
+              <li>Guided improvements to the TA program that were adopted to increase session effectiveness and engagement.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2024-12">December 2024</time> &ndash; Present<br>Ithaca, NY
+          </div>
+          <div>
+            <h3>Delta Delta Delta Sorority</h3>
+            <p class="role">Director of PR and Marketing</p>
+            <ul class="bullets">
+              <li>Managed organic social channels and developed brand-aligned content, increasing TikTok views by 140%.</li>
+              <li>Developed a content tracker to ensure equitable coverage of the chapter&rsquo;s 150+ members across owned social channels.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="entry reveal">
+          <div class="entry-meta">
+            <time datetime="2023-09">September 2023</time> &ndash; Present<br>Ithaca, NY
+          </div>
+          <div>
+            <h3>Students for Early College Access</h3>
+            <p class="role">Treasurer</p>
+            <ul class="bullets">
+              <li>Manage the club budget and reimbursements, and secured university funding for year-round programming.</li>
+              <li>Support underrepresented high school students through campus tours, application guidance, and resources.</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="block" id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">05 &mdash; Skills</span>
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <div class="skills-grid indent reveal">
+        <div class="skill-group">
+          <h3>Marketing &amp; Strategy</h3>
+          <ul class="tags">
+            <li>Paid Media Analysis</li>
+            <li>Social &amp; Content Strategy</li>
+            <li>Competitive Analysis</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Analytics &amp; Research</h3>
+          <ul class="tags">
+            <li>Market Research</li>
+            <li>Performance Reporting</li>
+            <li>Python</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data &amp; CRM Tools</h3>
+          <ul class="tags">
+            <li>Microsoft Excel</li>
+            <li>Power BI</li>
+            <li>Tableau</li>
+            <li>Salesforce</li>
+            <li>Mixpanel</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Design &amp; Presentation</h3>
+          <ul class="tags">
+            <li>PowerPoint</li>
+            <li>Canva</li>
+            <li>Adobe Photoshop</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block tint" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-num">06 &mdash; Contact</span>
+        <h2 id="contact-title">Let&rsquo;s connect</h2>
+      </div>
+      <div class="indent">
+        <p class="contact-lead reveal">I&rsquo;m seeking full-time roles in marketing and strategy beginning after graduation in 2027.</p>
+        <ul class="contact-list reveal">
+          <li>
+            <span class="label">Email</span>
+            <a href="mailto:js3688@cornell.edu">js3688@cornell.edu</a>
+          </li>
+          <li>
+            <span class="label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/julia-strum/" target="_blank" rel="noopener noreferrer">linkedin.com/in/julia-strum</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="fname">Julia Strum</p>
+    <p>&copy; <span id="year">2026</span> Julia Strum. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* Header border on scroll */
+  var header = document.querySelector('.site-header');
+  function onScroll() { header.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Mobile menu */
+  var toggle = document.querySelector('.menu-toggle');
+  var links = document.getElementById('nav-links');
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? 'Close' : 'Menu';
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  links.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 720) setMenu(false);
+  });
+
+  /* Move focus to section after in-page navigation (keyboard users) */
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var id = a.getAttribute('href').slice(1);
+      var target = id && document.getElementById(id);
+      if (!target || id === 'top') return;
+      var heading = target.querySelector('h2') || target;
+      heading.setAttribute('tabindex', '-1');
+      setTimeout(function () { heading.focus({ preventScroll: true }); }, 0);
+    });
+  });
+
+  /* Entrance animations */
+  var reveals = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  }
+
+  /* Highlight the nav link for the section in view */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function updateActive() {
+    var y = window.scrollY + window.innerHeight * 0.35;
+    var current = null;
+    sections.forEach(function (s, i) { if (s && s.offsetTop <= y) current = i; });
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = sections.length - 1;
+    navLinks.forEach(function (a, i) {
+      if (i === current) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateActive, { passive: true });
+  updateActive();
+})();
+</script>
+</body>
+</html>
